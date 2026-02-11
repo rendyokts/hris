@@ -1,11 +1,7 @@
-import 'package:flutter/material.dart';
+import 'package:mobile/core/themes/color_theme.dart';
+import 'package:mobile/core/themes/text_style_theme.dart';
 
-abstract class Themes {
-  static ThemeData lightTheme = ThemeData();
-
-  static ThemeData darkTheme = ThemeData(
-    brightness: Brightness.dark,
-    scaffoldBackgroundColor: Color(0xff0b0b0c),
-    colorSchemeSeed: Color(0xfff8b522),
-  );
+abstract class CustomThemes {
+  static CustomColor color = CustomColor();
+  static CustomStyle style = CustomStyle();
 }

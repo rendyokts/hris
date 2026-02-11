@@ -14,11 +14,11 @@ mixin LoginCubit on State<LoginScreen> {
     super.dispose();
   }
 
-  void onLoginPressed() {
-    context.goNamed(ConstantRoutes.home);
+  void onLoginPressed(BuildContext context) {
+    context.go(ConstantRoutes.home);
   }
 
-  void onRegisterPressed() {
-    context.pushNamed(ConstantRoutes.register);
+  void onRegisterPressed(BuildContext context) {
+    context.push(ConstantRoutes.register);
   }
 }
